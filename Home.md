@@ -1,3 +1,3 @@
 Welcome to the helloworld wiki!
 
-[Test af Wiki]
+[Test of Wiki]
